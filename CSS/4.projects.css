@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.navbar {
+    width: 90%;
+    height: 80px;
+    margin: 25px auto;
+    background: #ffffff;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
+}
+
+.logo img {
+    width: 280px;
+    height: 50px;
+}
+
+.nav-links {
+    margin-top: 15px;
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111827;
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #7c3aed;
+}
+
+.nav-links .active::after {
+    content: "";
+    width: 100%;
+    height: 3px;
+    background: #7c3aed;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    border-radius: 10px;
+}
+
+.resume-btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    border: 1px solid #dcdcdc;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 600;
+    background: linear-gradient(135deg, #6C3BFF, #8B5CF6);
+    transition: .35s ease;
+    box-shadow: 0 10px 25px rgba(108, 59, 255, .25);
+}
+
+.resume-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 35px rgba(108, 59, 255, .35);
+    background: linear-gradient(135deg, #5B2FE0, #7B4AFF);
+}
+
+
+
+/* PROJECTS PAGE STYLES */
+.project-heading {
+    width: 90%;
+    margin: 50px auto;
+}
+
+.project-heading p {
+    color: #A855F7;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.project-heading h1 {
+    font-size: 50px;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+
+.projects {
+    width: 90%;
+    margin: 40px auto 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .10);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.project-card h3 {
+    margin-top: 15px;
+    font-size: 24px;
+}
+
+.project-card p {
+    margin: 15px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tech span {
+    background: #ede9fe;
+    color: #7c3aed;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.demo-btn,
+.github-btn {
+
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.demo-btn {
+    background: #7c3aed;
+    color: white;
+}
+
+.github-btn {
+    border: 1px solid #7c3aed;
+    color: #7c3aed;
+}
+
+.demo-btn:hover {
+    background: #6528d1;
+}
+
+.github-btn:hover {
+    background: #7c3aed;
+    color: white;
+}
+
+
+footer {
+    background: #2d1457;
+    color: white;
+    padding: 50px 0;
+}
+
+.footer-container {
+    width: 90%;
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-box {
+    width: 30%;
+}
+
+.footer-box h2,
+.footer-box h3 {
+    margin-bottom: 15px;
+}
+
+.footer-box p {
+    color: #ddd;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-box ul li a:hover {
+    color: #A855F7;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    background: white;
+    color: #7c3aed;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.social-icons a:hover {
+    background: #7c3aed;
+    color: white;
+}
+
+.copyright {
+    color: #ddd;
+}
+
+
+@media(max-width:992px) {
+
+    .projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-box {
+        width: 100%;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .nav-links {
+        margin: 20px 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .project-heading h1 {
+        font-size: 38px;
+    }
+
+}
